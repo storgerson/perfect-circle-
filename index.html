@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfect Circle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Perfect Circle</h1>
+      <p class="subtitle">Draw a perfect circle. Go.</p>
+    </header>
+
+    <div id="game-area">
+      <canvas id="canvas"></canvas>
+      <div id="overlay" class="hidden">
+        <div id="result-card">
+          <div id="score-display">
+            <span id="score-value">0</span>
+            <span class="score-label">%</span>
+          </div>
+          <div id="score-grade"></div>
+          <div id="score-message"></div>
+          <div id="stats">
+            <div class="stat">
+              <span class="stat-label">Roundness</span>
+              <span id="stat-roundness" class="stat-value">—</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Smoothness</span>
+              <span id="stat-smoothness" class="stat-value">—</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Closure</span>
+              <span id="stat-closure" class="stat-value">—</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Size</span>
+              <span id="stat-size" class="stat-value">—</span>
+            </div>
+          </div>
+          <div id="best-score-display" class="hidden">
+            <span>Best: </span><span id="best-value">—</span><span>%</span>
+          </div>
+          <button id="try-again">Try Again</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="instructions">
+      <span>Click and drag to draw &nbsp;|&nbsp; Release to score</span>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
